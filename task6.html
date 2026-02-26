@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asynchronous</title>
+</head>
+<body>
+    <h1>Asynchronous Functions</h1>
+    <script>
+        const fetchData = async () => {
+            const res = await fetch('https://jsonplaceholder.typicode.com/users/1');
+            const data = await res.json();
+
+            console.log("Fetched Data: ",data.name);
+        };
+        fetchData();
+    </script>
+</body>
+</html>
